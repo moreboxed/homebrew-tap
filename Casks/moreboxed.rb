@@ -1,6 +1,6 @@
 cask "moreboxed" do
-  version "0.1.68"
-  sha256 "97499978330236804d388ff17527e3d0adb3af324646341f61e7d5b6c561c22f"
+  version "0.1.69"
+  sha256 "112a6acab8924c4d925480fa701c23b814ec7ed1213282b9450e25a6f5143b37"
 
   url "https://github.com/moreboxed/releases/releases/download/v#{version}/Moreboxed-#{version}.zip"
   name "Moreboxed"
