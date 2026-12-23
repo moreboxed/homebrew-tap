@@ -1,13 +1,20 @@
 cask "moreboxed" do
-  version "0.1.69"
-  sha256 "112a6acab8924c4d925480fa701c23b814ec7ed1213282b9450e25a6f5143b37"
+  version "0.2.0"
+  sha256 "cfb69acf1055316bf22d2f394b234f5049514874cb8ef4236499f0226be44b43"
 
-  url "https://github.com/moreboxed/releases/releases/download/v#{version}/Moreboxed-#{version}.zip"
+  url "https://github.com/moreboxed/releases/releases/download/v#{version}/Moreboxed-#{version}-arm64.zip"
   name "Moreboxed"
-  desc "Fast, local macOS virtual machines"
+  desc "Native macOS virtual machine manager for Linux, macOS, Windows 11, and Android"
   homepage "https://moreboxed.com"
 
+  depends_on macos: ">= :sequoia"
+  depends_on arch: :arm64
   auto_updates true
 
   app "Moreboxed.app"
+  binary "#{appdir}/Moreboxed.app/Contents/MacOS/mb"
+
+  zap trash: [
+    "~/.mb",
+  ]
 end
